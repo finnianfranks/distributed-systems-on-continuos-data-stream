@@ -1,0 +1,5 @@
+simultaneous long and short positions in two highly coordinated stocks
+buy one asset and sell the other
+based on historical correlation of the two assets
+we like a correlation of .8--open to revision
+need historical correlation and technical analysis(synonymous for  predictive modeling)
